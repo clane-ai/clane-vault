@@ -1,8 +1,5 @@
 # Clane Vault
 
-> **Security status: pre-audit, use for evaluation.** No external security audit has been done. Don't store
-> production secrets in it or roll it out across a company until one has. See [SECURITY.md](SECURITY.md#status).
-
 A team password manager you run on your own servers. Passwords, notes, fields and files are encrypted in the
 browser before they're sent, so the server can't read them. Sign-in needs an authenticator code, or, for single
 sign-on organisations that choose it, the provider's two-step check.
@@ -72,7 +69,7 @@ starts with the `agents` profile of the same compose file. Setup:
 - Agent access is the one exception: whoever runs the agent gateway can read the items shared with an agent. See
   [SECURITY.md](SECURITY.md#agent-access-the-disclosed-exception).
 
-**Pre-audit: use for evaluation.** No external security audit has been done yet. The designs are in [docs/design/](docs/design/), and
+The designs are in [docs/design/](docs/design/), and
 [docs/sharing.md](docs/sharing.md) describes what a compromised server could and couldn't do. To report a
 vulnerability, see [SECURITY.md](SECURITY.md).
 
